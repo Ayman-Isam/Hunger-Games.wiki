@@ -1,0 +1,1 @@
+This is the setup wiki; this will guide you through all the steps required to run the plugin and create a game. 
