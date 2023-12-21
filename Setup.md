@@ -1,8 +1,32 @@
-This is the setup wiki; this will guide you through all the steps required to run the plugin and create a game. 
+# HungerGames Plugin Setup Guide
 
-1. Download the plugin and drag it to the plugins folder of your server. Next, download a world online, make your own world or just use a plain world, but downloading a hunger games specific world is recommended, the map that I’m currently using is called Seacliff SG by Berserker Builds on planetMC, a download link will be in the video description. Be sure to also set server settings on your liking such as difficulty, its recommended to disable mob spawns and game mode to adventure since this plugin doesn’t restore the map after a game. 
-2. Set the border to an amount you want, the border will start shrinking after a certain amount of time so you want the border to be exactly the size or slightly bigger than the world so the whole area is accessible. I know my world border is around 700 blocks and the centre of my map is 0, 0, so I can set my world border like this. 
-3. The next step is going to be setting the arena. What this will basically do is set the boundary that the plugin will scan and refill chests and land supply drops. To do that, you want to first select one of the corners and select the bottom block and another corner and the top block. Since chests can be quite high up, you want to make sure the selection covers all the blocks so you might want to set a block to bedrock for example at y 150 and then go to the opposite corner and set another block at like y = 0. Once you’ve selected the arena, you can run /create and this will create an arena and save it to your config file and will allow chests to be refilled
-4. Once that has been done, you want to set up chest. If you already downloaded a map online, it might already have chests and that can be nice. You can edit all the chests you want but keep in mind that there are different tiers of chests, with different tiers of loot, there is the regular chest, there are trapped-chests and barrels. By default, regular chests have the world loot while barrels have the best. Once you’ve filled your arena with the different types of chests, you can run the command /scanarena, this command will scan the whole arena for chests and save the coordinates to a different file. Keep in mind that you have to run this command whenever you change locations of chests. This command can take a while, upto 30 seconds depending on the size of the world. This command only needs to be run once unless the chest locations have been updated. 
-5. After that you need to come to the center of the map where you want the players to spawn. You can then run the command /spawnpoint, this will give you a stick that you can use to set up spawn points. These are the coordinates players will be teleported to before the game starts. In my map, I will set these points as spawn points since I want players to spawn here. 
-6. You now want to set up a lobby. Here should be the spawn point of players once they join the server. To create a lobby you just need to make sure you have a box that cannot be escaped and have a sign of any type that says [Join]. I have a beautifully decorated lobby with a sign already. Now clicking this should teleport you to one of the spawn points. Once you have two or more players in the lobby you can do /start and this should start the game.
+This guide will walk you through all the steps required to run the HungerGames plugin and create a game.
+
+## Downloading the Plugin
+
+1. Download the plugin and drag it to the plugins folder of your server.
+2. Download a world online, make your own world or use a plain world. It's recommended to download a Hunger Games specific world. The map currently in use is called Seacliff SG by Berserker Builds on PlanetMC. Be sure to also set server settings to your liking such as difficulty. It's recommended to disable mob spawns and set the game mode to adventure since this plugin doesn’t restore the map after a game.
+
+## Setting the Border
+
+1. Set the border to an amount you want. The border will start shrinking after a certain amount of time so you want the border to be exactly the size or slightly bigger than the world so the whole area is accessible.
+
+## Creating the Arena
+
+1. Select one of the corners and select the bottom block and another corner and the top block. 
+2. Once you’ve selected the arena, you can run `/create`. This will create an arena and save it to your config file and will allow chests to be refilled.
+
+## Placing the Chests
+
+1. If you already downloaded a map online, it might already have chests. You can edit all the chests you want but keep in mind that there are different tiers of chests, with different tiers of loot.
+2. Once you’ve filled your arena with the different types of chests, you can run the command `/scanarena`. This command will scan the whole arena for chests and save the coordinates to a different file. 
+
+## Setting the Spawn Points
+
+1. Come to the center of the map where you want the players to spawn. 
+2. Run the command `/spawnpoint`. This will give you a stick that you can use to set up spawn points.
+
+## Creating the Lobby
+
+1. Create a lobby where players will spawn once they join the server. 
+2. To create a lobby you just need to make sure you have a box that cannot be escaped and have a sign of any type that says `[Join]`.
