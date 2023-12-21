@@ -4,10 +4,12 @@ Welcome to the HungerGames Wiki! This is a contemporary Spigot plugin, drawing i
 
 This plugin is perfect for group play, whether it’s a friendly gathering or a club event. It’s also ideally suited for small scale servers. Join us for an unforgettable adventure where only the strongest survive!
 
-## Setup
-### Arena: 
-To set up the arena for the game, check out the [Arena Setup Wiki](https://github.com/Ayman-Isam/Hunger-Games/wiki/Setup). You can find guides on how to set up arena dimensions, world border, starting points, etc.
-### Config: 
-To change the settings for the game, check out the [Config Wiki](https://github.com/Ayman-Isam/Hunger-Games/wiki/Config). You can find guides on how to change game settings such as game time, border shrink rate, chest item numbers, frequency and number of supply drops, etc.
-### Items:
-To change the items that spawn in the arena chests, visit the [Items Wiki](https://github.com/Ayman-Isam/Hunger-Games/wiki/Items). You can find guides on changing loot, changing potion effects, changing enchantment of items, changing number of items, etc. for three different tiers of chests.
+## Setup: 
+To set up the game, check out the [Setup Wiki](https://github.com/cantankerous-ally/Hunger-Games/wiki/Setup). You can find guides on how to set up arena dimensions, world border, starting points, etc.
+## Config: 
+To change the settings for the game, check out the [Config Wiki](https://github.com/Ayman-Isam/cantankerous-ally/Hunger-Games/wiki/Config). You can find guides on how to change game settings such as game time, border shrink rate, chest item numbers, frequency and number of supply drops, etc.
+## Items:
+To change the items that spawn in the arena chests, visit the [Items Wiki](https://github.com/cantankerous-ally/Hunger-Games/wiki/Items). You can find guides on changing loot, changing potion effects, changing enchantment of items, changing number of items, etc. for three different tiers of chests.
+## Commands:
+To find a list of the commands that are in this plugin, check out the [Command Wiki](https://github.com/cantankerous-ally/Hunger-Games/wiki/Commands). You can find information on all the commands along with their arguments, usage and permissions, for example, /start, /stop, /supplydrop etc.
+## CheatSheets
