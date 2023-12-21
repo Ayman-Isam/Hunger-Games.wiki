@@ -1,0 +1,1 @@
+This page lists all the commands in the plugin, their descriptions and their functions
