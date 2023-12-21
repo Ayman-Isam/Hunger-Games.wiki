@@ -12,4 +12,5 @@ To change the settings for the game, check out the [Config Wiki](https://github.
 To change the items that spawn in the arena chests, visit the [Items Wiki](https://github.com/cantankerous-ally/Hunger-Games/wiki/Items). You can find guides on changing loot, changing potion effects, changing enchantment of items, changing number of items, etc. for three different tiers of chests.
 ## Commands:
 To find a list of the commands that are in this plugin, check out the [Command Wiki](https://github.com/cantankerous-ally/Hunger-Games/wiki/Commands). You can find information on all the commands along with their arguments, usage and permissions, for example, /start, /stop, /supplydrop etc.
-## CheatSheets
+## Cheat Sheets
+To find references needed for editing items and configs, visit the [Cheat Sheets Wiki](https://github.com/cantankerous-ally/Hunger-Games/wiki/Cheat-Sheets). You can find guides on how to edit potion effects, firework effects, item enchantments etc. 
