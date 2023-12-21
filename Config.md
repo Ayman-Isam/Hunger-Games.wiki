@@ -1,0 +1,1 @@
+This wiki gives you a tutorial on configuring the settings for the game.
