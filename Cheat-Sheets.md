@@ -1,0 +1,1 @@
+This page contains references from the spigot API required for editing items and changing effects
