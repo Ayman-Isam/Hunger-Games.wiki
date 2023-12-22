@@ -3,7 +3,9 @@
 ## Items, as of 1.20.4, visit https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html for the latest information
 
 ACACIA_BOAT
+
 ACACIA_BUTTON
+
 ACACIA_CHEST_BOAT
 ACACIA_DOOR
 ACACIA_FENCE
