@@ -1,6 +1,6 @@
 ## Default Config File with Notes
 
-```
+``` yaml
 # Minimum and Maximum stacks of different items for regular chests
 min-chest-content: 3
 max-chest-content: 6
