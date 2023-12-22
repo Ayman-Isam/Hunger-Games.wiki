@@ -1,4 +1,5 @@
-## Objective: The main objective of this game is to be the last one alive in the game by defeating all other players. Looting chests and Supply Drops to gain various types of loot can vastly increase the chances of survival.
+## Objective: 
+The main objective of this game is to be the last one alive in the game by defeating all other players. Looting chests and Supply Drops to gain various types of loot can vastly increase the chances of survival.
 
 ## Progression: 
 The game is 10 minutes. There is a 20 second countdown before the game starts. Once the time is over, the game starts and a 30 second grace period starts where PvP is disabled and players generally take this time to loot the mid chests and leave the centre of the map. Players use the next few minutes to go around the map looting chests and Supply drops. With 7 minutes left, the border starts shrinking and the players start moving towards the centre. As the border shrinks, players go towards the centre and engage in fights where some of the people are eliminated. The rest of the players keep moving towards the center, engaging in fights until there is only 1 player left. The remaining player is the winner. To change the time, grace-period, border-shrink time please visit the [Config Wiki](https://github.com/cantankerous-ally/Hunger-Games/wiki/Config)
