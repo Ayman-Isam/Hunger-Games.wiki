@@ -30,7 +30,7 @@ Once you've set up chests in the map, you can start setting up Spawnpoints. Spaw
 
 ## Creating the Lobby
 
-Once you're done setting up the Spawn Points, you can set up the lobby. The lobby is the place where the players will spawn before and after games. It's recommended to build the lobby on top of the center of the map so that people can look down on the map, similar to bedwars lobbies. For the lobby you can use anything to build it, glass, wood or barrier blocks, you just have to make sure that people can't escape the lobby. To teleport players from the lobby to one of the spawnpoints, place a sign with the writing '[Join]'(remember to have the brackets). When players left or right click the sign, they'll be teleported to the spawnpoint
+Once you're done setting up the Spawn Points, you can set up the lobby. The lobby is the place where the players will spawn before and after games. It's recommended to build the lobby on top of the center of the map so that people can look down on the map, similar to bedwars lobbies. For the lobby you can use anything to build it, glass, wood or barrier blocks, you just have to make sure that people can't escape the lobby. To teleport players from the lobby to one of the spawnpoints, place a sign with the writing '[Join]'(remember to have the brackets). When players right click the sign, they'll be teleported to the spawnpoint. If the sign doesn't work, check you have spawn protection disabled since it prevents players from clicking signs.
 
 ## Starting the game
 
