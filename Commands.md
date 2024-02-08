@@ -26,6 +26,3 @@ Used to scan the arena for chests and saving locations. Needs to be run when the
 
 ## `/border num_blocks center_x center_z`
 Used to set the size of the border in a game. num_blocks needs to be replaced with the width of the border from one end of the border to another, center_x and center_z to set the center of the world border.
-
-## `/move-toggle`
-Used to enable and disable the cancelling of player movement in the arena, specially useful for servers not fully dedicated to hungergames. 
