@@ -35,17 +35,57 @@ If you want to update the translations for an existing language, follow these st
 3. Update the translations as needed. Each line should be in the format - key: "Translation".
 4. Save and close the file. Your changes will take effect the next time the server is started.
 
+## Using Minecraft Color Formatting
+Minecraft supports a variety of color codes and formatting codes that you can use to change the color and style of text in the game. These codes can be used in your language files to customize the appearance of the plugin's messages.  Here's how you can use these codes:
+1. Color Codes: To change the color of text, use the & symbol followed by a digit or a letter from 0 to f. For example, &6 will change the text color to gold, and &f will change it to white. Here's a list of all the color codes:  
+* &0: Black
+* &1: Dark Blue
+* &2: Dark Green
+* &3: Dark Aqua
+* &4: Dark Red
+* &5: Dark Purple
+* &6: Gold
+* &7: Gray
+* &8: Dark Gray
+* &9: Blue
+* &a: Green
+* &b: Aqua
+* &c: Red
+* &d: Light Purple
+* &e: Yellow
+* &f: White
+
+2. Formatting Codes: To apply a style to the text, use the & symbol followed by a letter from k to o. For example, &l will make the text bold, and &n will underline it. Here's a list of all the formatting codes:  
+* &k: Obfuscated
+* &l: Bold
+* &m: Strikethrough
+* &n: Underline
+* &o: Italic
+* &r: Reset (removes all color and style from the text)
+
+Remember, these codes only change the color or style of the text that follows them. To apply a color or style to the entire line, place the code at the beginning of the line. To apply different colors or styles to different parts of the line, place each code before the part of the line you want to change.  For example, to make a message appear in bold gold text, you would use the codes &6 and &l like this:
+
+``` yaml
+game-start: "&6&lThe game has started!"
+```
+
+This will display the message "The game has started!" in bold gold text in the game.
+
 ## Language Errors
-If you encounter a "Message not found" error while using the HungerGames plugin, it means that a specific message key could not be found in the language file that the plugin is currently using. This could be due to a missing or incorrect key in the language file.  Here's what you can do to resolve this issue:  
-1. Check the console or logs for the missing key: The error message in the console or logs will specify the key that could not be found. For example, it might say "Message not found for key: game-start". In this case, "game-start" is the missing key.  
-2. Locate the language file: The language files are located in the plugins/HungerGames/lang directory in your server's files. The file for each language is named with the language code (for example, en_us.yml for English).  
-3. Open the language file: Open the language file that your server is using in a text editor. If you're not sure which file your server is using, it's likely using the default language file, which is en_us.yml.  
-4. Check for the missing key: Each line in the language file should be in the format key: "Translation". Check if the missing key is in the file. If it's not, that's likely the cause of the error.  
-5. Add or correct the missing key: If the key is missing, you can add it to the file. If the key is there but the format is incorrect, you can correct it. Each line should be in the format key: "Translation". For example, if the missing key is "game-start", you might add a line like this:
+If you encounter a "Message not found" error while using the HungerGames plugin, it means that a specific message key could not be found in the language file that the plugin is currently using. This could be due to a missing or incorrect key in the language file. Here's what you can do to resolve this issue: 
+1. **Identify the Missing Key:** Check the console or logs for the missing key. The error message in the console or logs will specify the key that could not be found. For example, it might say "Message not found for key: game-start". In this case, "game-start" is the missing key.  
+2. **Locate the language file:** The language files are located in the plugins/HungerGames/lang directory in your server's files. The file for each language is named with the language code (for example, en_us.yml for English).  
+3. **Open the language file:** Open the language file that your server is using in a text editor. If you're not sure which file your server is using, it's likely using the default language file, which is en_us.yml.  
+4. **Check for the missing key:** Each line in the language file should be in the format key: "Translation". Check if the missing key is in the file. If it's not, that's likely the cause of the error.  
+5. **Add or correct the missing key:** If the key is missing, you can add it to the file. If the key is there but the format is incorrect, you can correct it. Each line should be in the format key: "Translation". For example, if the missing key is "game-start", you might add a line like this:
 ```yaml
 game-start: "The game has started!"
 ```
-6. Save and close the file: After making your changes, save and close the file. The next time the server is started, it will use the updated language file.
+6. **Save and close the file:** After making your changes, save and close the file. The next time the server is started, it will use the updated language file.
+
+7. **Update the Plugin:** If you've made changes to the language file, you'll need to update the plugin to use the new file. You can do this by restarting your server or by using a plugin manager to reload the plugin.
+
+8. **Handling Future Missing Keys:** If the plugin is updated and new keys are added to the language files, you may encounter missing keys again. To handle this, you can repeat the steps above to add the new keys to your language file. Alternatively, you can download the latest language files from the plugin's GitHub repository and replace your current files with them.
 
 If you're still having trouble after following these steps, consider seeking help through [GitHub Issues](https://github.com/Ayman-Isam/Hunger-Games/issues) or our [Discord Server](https://discord.com/invite/qcRfPHnZtp).
 
@@ -80,103 +120,128 @@ We appreciate all contributions, and we're excited to see how you can help impro
 ## Sample file - en_US
 
 ```yaml
-time-remaining: "Time remaining"
-no-permission: "You do not have permission to run this command."
-no-server: "This command can only be executed by players."
+time-remaining: "&eTime remaining"
+no-permission: "&cYou do not have permission to run this command"
+no-server: "&cThis command can only be executed by players"
+config-reloaded: "&aConfig has been reloaded"
 
 arena:
-  save-error: "Could not save arena.yml to "
-  stick-left: "Left-click to select position 1."
-  stick-right: "Right-click to select position 2."
-  given-stick: "You have been given an Arena Selector."
-  region-created: "Region created and saved to arena.yml!"
-  invalid-values: "Invalid position values detected!"
-  no-values: "You must set both positions first using the Arena Selector."
+  stick-name: "&aArena Selector"
+  save-error: "&cCould not save arena.yml to "
+  stick-left: "&bLeft-click to select position 1"
+  stick-right: "&bRight-click to select position 2"
+  given-stick: "&aYou have been given an Arena Selector"
+  region-created: "&aRegion created and saved to arena.yml!"
+  invalid-values: "&cInvalid position values detected!"
+  no-values: "&cYou must set both positions first using the Arena Selector"
 
 border:
-  usage: "Usage: border <size> <center-x> <center-z>."
-  invalid-arguments: "Invalid values detected. Please enter valid numbers!"
-  wrong-world: "World not found. Please set the level-name in server.properties to 'world', level-name=world."
+  usage: "&eUsage: border <size> <center-x> <center-z>"
+  invalid-args: "&cInvalid values detected. Please enter valid numbers!"
+  wrong-world: "&cWorld not found. Please set the level-name in server.properties to 'world', level-name=world"
   args-1: "<size>"
   args-2: "<center-x>"
   args-3: "<center-z>"
+  success-message-1: "&aBorder size set to "
+  success-message-2: " with center at X="
+  success-message-3: ", Z="
 
 chestrefill:
-  no-arena: "Create an arena first to run this command!"
-  created-items: "Created a new items.yml file!"
-  failed-items: "Could not create items.yml file!"
-  failed-locations: "Could not save chest locations to file!"
-  chest-refilled: "Chests have been refilled!"
+  no-arena: "&cCreate an arena first to run this command!"
+  created-items: "&aCreated a new items.yml file!"
+  failed-items: "&cCould not create items.yml file!"
+  failed-locations: "&cCould not save chest locations to file!"
+  chest-refilled: "&aChests have been refilled!"
 
 endgame:
-  not-started: "The game has not started yet!"
-  ended: "The game has ended."
+  not-started: "&cThe game has not started yet!"
+  ended: "&6The game has been ended by an admin."
+
+join:
+  already-joined: "&cYou have already joined the game!"
+  auto-join: "&bYou have been automatically joined to the game!"
+  join-fail: "&cNot enough spawnpoints to autojoin!"
 
 scanarena:
-  region-undef: "The area region is not defined in the config."
-  saved-locations: "Chest locations have been saved."
-  failed-locations: "Could not save chest locations to file!"
+  region-undef: "&cThe area region is not defined in the config."
+  saved-locations: "&aChest locations have been saved."
+  failed-locations: "&cCould not save chest locations to file!"
 
 setspawn:
-  stick-name: "Spawn Point Selector."
-  given-stick: "You have been given a Spawn Point Selector."
-  spawn-reset: "Spawn Points have been reset."
+  stick-name: "&bSpawn Point Selector."
+  given-stick: "&dYou have been given a Spawn Point Selector."
+  spawn-reset: "&6Spawn Points have been reset."
+
+spectate:
+  spectating-player: "&dYou are now spectating "
+  no-player: "&cNo players to teleport to!"
+  not-spectator: "&cYou are not a spectator!"
+  gui-message: "&bTeleport to player"
+  message: "&dSpectate players with /spectate"
 
 startgame:
-  min-players: "There must be at least %d players to start the game!"
-  set-spawn-arena: "Set up the arena and spawn points first!"
-  set-spawn: "Set up spawn points first!"
-  set-arena: "Set up the arena first!"
-  started: "The game has already started!"
-  starting: "The game is currently starting."
-  20-s: "The game will start in 20 seconds!"
-  15-s: "15 seconds left!"
-  10-s: "10 seconds left!"
-  5-s: "5 seconds left!"
-  4-s: "4 seconds left!"
-  3-s: "3 seconds left!"
-  2-s: "2 seconds left!"
-  1-s: "1 second left!"
+  min-players: "&cThere must be at least %d players to start the game!"
+  set-spawn-arena: "&cSet up the arena and spawn points first!"
+  set-spawn: "&cSet up spawn points first!"
+  set-arena: "&cSet up the arena first!"
+  started: "&cThe game has already started!"
+  starting: "&cThe game is currently starting."
+  20-s: "&eThe game will start in 20 seconds!"
+  15-s: "&615 seconds left!"
+  10-s: "&610 seconds left!"
+  5-s: "&c5 seconds left!"
+  4-s: "&c4 seconds left!"
+  3-s: "&c3 seconds left!"
+  2-s: "&c2 seconds left!"
+  1-s: "&c1 second left!"
 
 supplydrop:
-  no-arena: "Create an arena first to run this command!"
-  created-items: "Created a new items.yml file!"
-  failed-items: "Could not create items.yml file!"
-  append-1: "Spawned "
-  append-2: " supply drops at "
+  no-arena: "&cCreate an arena first to run this command!"
+  created-items: "&aCreated a new items.yml file!"
+  failed-items: "&cCould not create items.yml file!"
+  spawned: "&dSpawned supply drop at &b"
 
 game:
-  game-start: "The game has started!"
-  grace-start: "The grace period has started! PvP is disabled."
-  grace-end: "The grace period has ended! PvP is enabled."
-  score-name: "Game Info"
-  score-time: "Time Left:"
-  score-alive: "Players Alive:"
-  score-border: "Border Size:"
-  game-end: "The game has ended!"
-  winner-text: " is the winner!"
-  time-up: "The time is up! No one won the game!"
+  game-start: "&aThe game has started!"
+  grace-start: "&6The grace period has started! PvP is disabled."
+  grace-end: "&cThe grace period has ended! PvP is enabled."
+  score-name: "&aGame Info"
+  score-time: "Time Left: "
+  score-alive: "Players Alive: "
+  score-border: "Border Size: "
+  score-borderShrink: "BorderShrink in: "
+  score-pvp: "PvP in: "
+  score-chestrefill: "Chestrefill in: "
+  score-supplydrop: "Supplydrop in: "
+  score-supplydrop-latest: "Supplydrop at: "
+  game-end: "&6The game has ended!"
+  winner-text: "&d is the winner!"
+  time-up: "&6The time is up! No one won the game!"
 
 setarena:
-  first-pos-1: "First position set at X="
+  first-pos-1: "&dFirst position set at &bX="
   first-pos-2: ", Y="
   first-pos-3: ", Z="
-  second-pos-1: "Second position set at X="
+  second-pos-1: "&dSecond position set at &bX="
   second-pos-2: ", Y="
   second-pos-3: ", Z="
 
 setspawnhandler:
-  failed-save: "Could not save config to the specified location."
-  duplicate: "You can't choose the same block for two spawn points!"
-  position-set: "Position "
-  max-spawn: "You have reached the maximum number of spawn points!"
-  game-started: "Game has already started."
-  joined-message-1: " has joined ["
-  joined-message-2: "/"
-  joined-message-3: "]"
-  spawn-filled: "All spawn points are currently occupied!"
+  failed-save: "&cCould not save config to the specified location."
+  duplicate: "&cYou can't choose the same block for two spawn points!"
+  position-set: "&dPosition &6"
+  set-at: " &dset at &bX: "
+  coord-y: " Y: "
+  coord-z: " Z: "
+  max-spawn: "&cYou have reached the maximum number of spawn points!"
+  game-started: "&cGame has already started."
+  joined-message-1: "&7 has joined "
+  joined-message-2: "["
+  joined-message-3: "/"
+  joined-message-4: "]"
+  spawn-filled: "&cAll spawn points are currently occupied!"
 
 borderhandler:
-  start-shrink: "The world border has started to shrink."
+  start-shrink: "&6The world border has started to shrink"
 ```
 
