@@ -11,10 +11,12 @@ max-barrel-content: 7
 min-trapped-chest-content: 4
 max-trapped-chest-content: 7
 # Number of supply-drops dropped simultaneously, 1 by default
-num-supply-drops: 1
+num-supply-drops: 2
 # Minimum and Maximum stacks of different items for supply drops
 min-supply-drop-content: 2
 max-supply-drop-content: 6
+# Show supplydrops coords in scoreboard
+show-supplydrop: true
 # Length of the game in seconds (default: 900)
 game-time: 900
 # Length of the grace period (time after which PvP is enabled) in seconds, use 0 for no grace period,(default: 30)
@@ -24,11 +26,19 @@ supplydrop:
   interval: 30
 # Interval of chests being refilled in seconds, use any time higher than game-time for no chestrefills, (default: 600)
 chestrefill:
-  time: 600
+  interval: 180
+# Minimum number of players in a game, default is 2
+min-players: 2
+# Maximum number of players in a game, default is 24
+max-players: 24
+# Enable or disable players spectating on death, default is false, set to true to enable
+spectating: true
+# Enable auto-joining of games, default is false, set to true to enable
+auto-join: false
 # Border settings
 border:
   # Border size in blocks, use size bigger than arena for no border, (default: 100)
-  size: 100.0
+  size: 700.0
   # Time in seconds after which border starts shrinking, use any time higher than game-time for no border, (default: 180)
   start-time: 180
   # Time in seconds after which border stops shrinking (default: 780)
@@ -47,9 +57,9 @@ bedrock-buff:
     - SPEED
 # Applying temporary buffs for killing players
 killer-effects:
-  - effect: DAMAGE_RESISTANCE
-    duration: 300
-    level: 0
+  - effect: DAMAGE_RESISTANCE # Effect type according to bukkit enum
+    duration: 300 # Duration in ticks, 20 ticks = 1 second
+    level: 0 # Effect level, 0 for base level
   - effect: INCREASE_DAMAGE
     duration: 300
     level: 0
