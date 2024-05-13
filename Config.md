@@ -11,12 +11,12 @@ max-barrel-content: 7
 min-trapped-chest-content: 4
 max-trapped-chest-content: 7
 # Number of supply-drops dropped simultaneously, 1 by default
-num-supply-drops: 2
+num-supply-drops: 1
 # Minimum and Maximum stacks of different items for supply drops
 min-supply-drop-content: 2
 max-supply-drop-content: 6
-# Show supplydrops coords in scoreboard
-show-supplydrop: true
+# Players Per Team
+players-per-team: 1
 # Length of the game in seconds (default: 900)
 game-time: 900
 # Length of the grace period (time after which PvP is enabled) in seconds, use 0 for no grace period,(default: 30)
@@ -27,6 +27,9 @@ supplydrop:
 # Interval of chests being refilled in seconds, use any time higher than game-time for no chestrefills, (default: 600)
 chestrefill:
   interval: 180
+auto-start:
+  enabled: false
+  players: 8
 # Minimum number of players in a game, default is 2
 min-players: 2
 # Maximum number of players in a game, default is 24
@@ -34,7 +37,7 @@ max-players: 24
 # Enable or disable players spectating on death, default is false, set to true to enable
 spectating: true
 # Enable auto-joining of games, default is false, set to true to enable
-auto-join: false
+auto-join: true
 # Border settings
 border:
   # Border size in blocks, use size bigger than arena for no border, (default: 100)
@@ -65,6 +68,9 @@ killer-effects:
     level: 0
   - effect: REGENERATION
     duration: 600
+    level: 0
+  - effect: ABSORPTION
+    duration: 30
     level: 0
 # For more information on changing potion effects, see https://github.com/cantankerous-ally/Hunger-Games/wiki/Cheat-Sheets/
 
