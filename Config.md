@@ -76,4 +76,16 @@ killer-effects:
 
 ```
 
-##Chest content
+## Chests and Supplydrops
+
+This section of the config.yml file allows you to customize the loot distribution in the HungerGames plugin.
+
+### Chests
+`min-chest-content` and `max-chest-content`: Define the range of item stacks in regular chests. Default values are 3 and 6 respectively.  
+`min-barrel-content` and `max-barrel-content`: Define the range of item stacks in barrels. Default values are 4 and 7 respectively.  
+`min-trapped-chest-content` and `max-trapped-chest-content`: Define the range of item stacks in trapped chests. Default values are 4 and 7 respectively.  
+### Supply Drops
+`num-supply-drops`: This setting determines the number of supply drops that are dropped simultaneously. The default value is 1.  
+`min-supply-drop-content and max-supply-drop-content`: Define the range of item stacks in supply drops. Default values are 2 and 6 respectively.  
+
+By adjusting these settings, you can control the loot distribution in your HungerGames matches, making the game more challenging or easier based on your player base's preferences.
