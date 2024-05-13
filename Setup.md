@@ -35,3 +35,7 @@ Once you're done setting up the Spawn Points, you can set up the lobby. The lobb
 ## Starting the game
 
 Finally, once you have mulitple players in the spawnpoints, you can run the command `/hg start` and this will start a timer of 20 seconds and start the game after this. To learn more about the how the game works, visit gameplay [Gameplay Wiki](https://github.com/cantankerous-ally/Hunger-Games/wiki/Gameplay). To change settings for the game including time, supply drop rate, number of chest items visit the [Config Wiki](https://github.com/cantankerous-ally/Hunger-Games/wiki/Config). Have a fun game!
+
+## Team Mode
+
+This plugin supports a team mode where players are randomly put into teams of players based on the config.yml. To enable it change the key `players-per-team` in the config.yml file to however many players per team you want in the plugin. 
