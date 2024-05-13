@@ -75,3 +75,5 @@ killer-effects:
 # For more information on changing potion effects, see https://github.com/cantankerous-ally/Hunger-Games/wiki/Cheat-Sheets/
 
 ```
+
+##Chest content
