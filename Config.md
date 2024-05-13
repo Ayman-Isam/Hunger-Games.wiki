@@ -75,21 +75,3 @@ killer-effects:
 # For more information on changing potion effects, see https://github.com/cantankerous-ally/Hunger-Games/wiki/Cheat-Sheets/
 
 ```
-
-## Chests and Supplydrops
-
-This section of the config.yml file allows you to customize the loot distribution in the HungerGames plugin.
-
-### Chests
-`min-chest-content` and `max-chest-content`: This setting determines the number of items in regular chests when they're refilled. Default values are 3 and 6 respectively.  
-`min-barrel-content` and `max-barrel-content`: This setting determines the number of items in barrels when they're refilled. Default values are 4 and 7 respectively.  
-`min-trapped-chest-content` and `max-trapped-chest-content`: This setting determines the number of items in trapped chests when they're refilled. Default values are 4 and 7 respectively.
-`chestrefill.interval`: This setting determines the interval in seconds at which chests are refilled. If the value is higher than the game time, chests will not be refilled. The default value is 180.  
-### Supply Drops
-`num-supply-drops`: This setting determines the number of supply drops that are dropped simultaneously. The default value is 1.  
-`min-supply-drop-content and max-supply-drop-content`: Define the range of item stacks in supply drops. Default values are 2 and 6 respectively.  
-`supplydrop.interval`: This setting determines the interval in seconds after which supplydrops are spawned. If the value is higher than the game time, supplydrops will not be spawned. The default value is 30.  
-
-By adjusting these settings, you can control the loot distribution in your HungerGames matches, making the game more challenging or easier based on your player base's preferences.
-
-## 
