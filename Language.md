@@ -8,6 +8,7 @@ The HungerGames plugin provides direct support for the following languages, mean
 * Hindi (India) - hi_IN
 * Chinese (China) - zh_CN
 * Arabic (Saudi Arabia) - ar_SA
+* Russian (Russia) - ru_RU
 
 These languages are supported through the use of language files, which are saved in the lang directory of the plugin's data folder. Each language has a corresponding .yml file, named with the language code (for example, en_us.yml for English). Please note that these files may contain inaccuracies in translations as they were generated using AI. If you wish to report any inaccuracies in translations, please refer to the [contributions](https://github.com/Ayman-Isam/Hunger-Games/wiki/Language/#contributions) section at the bottom of this document. If a language file for a specific language does not exist, the plugin defaults to English. However, you have the option to add a language file of your choice. Please be aware that there can be variations within the same language. For instance, 'fr_fr' and 'fr_ca' are not identical. 
 
