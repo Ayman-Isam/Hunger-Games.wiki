@@ -15,6 +15,8 @@ num-supply-drops: 1
 # Minimum and Maximum stacks of different items for supply drops
 min-supply-drop-content: 2
 max-supply-drop-content: 6
+# Default world
+default-world: "world"
 # Players Per Team
 players-per-team: 1
 # Length of the game in seconds (default: 900)
@@ -38,10 +40,12 @@ max-players: 24
 spectating: true
 # Enable auto-joining of games, default is false, set to true to enable
 auto-join: true
+# Enable voting for solo, duo, trio
+voting: false
 # Border settings
 border:
   # Border size in blocks, use size bigger than arena for no border, (default: 100)
-  size: 700.0
+  size: 700
   # Time in seconds after which border starts shrinking, use any time higher than game-time for no border, (default: 180)
   start-time: 180
   # Time in seconds after which border stops shrinking (default: 780)
@@ -63,14 +67,11 @@ killer-effects:
   - effect: DAMAGE_RESISTANCE # Effect type according to bukkit enum
     duration: 300 # Duration in ticks, 20 ticks = 1 second
     level: 0 # Effect level, 0 for base level
-  - effect: INCREASE_DAMAGE
-    duration: 300
-    level: 0
   - effect: REGENERATION
     duration: 600
     level: 0
   - effect: ABSORPTION
-    duration: 30
+    duration: 300
     level: 0
 # For more information on changing potion effects, see https://github.com/cantankerous-ally/Hunger-Games/wiki/Cheat-Sheets/
 
