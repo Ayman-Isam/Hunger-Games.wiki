@@ -39,3 +39,10 @@ Finally, once you have mulitple players in the spawnpoints, you can run the comm
 ## Team Mode
 
 This plugin supports a team mode where players are randomly put into teams of players based on the config.yml. To enable it change the key `players-per-team` in the config.yml file to however many players per team you want in the plugin. 
+
+## Map change
+The HungerGames plugin supports multiple maps by looking for all the worlds in the server folder and allowing players to switch between them. Here's how it works:  
+- World Detection: During the plugin initialization, it scans the server folder for all available worlds. These worlds are then registered as potential maps for the game.  
+- Map Registration: Each detected world is registered with its configuration settings, including spawn points, arena boundaries, and other relevant details.  
+- Command for Switching Maps: The /hg map <map-name> command is used to switch between maps. The command checks if the specified map exists among the registered worlds.  
+- Validation: When a map change is requested, the plugin validates the map name against the registered worlds. If the map exists, the plugin proceeds with the switch; otherwise, it notifies the user that the map was not found.
