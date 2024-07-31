@@ -2,12 +2,30 @@ Here are all the commands for this plugin, note that all commands except for the
 
 ## `/hg join`
 Used to join the game, alternative for clicking the sign in the lobby.
+
+## `/hg leave`
+Used to leave the game
+
+## `/hg start`
+Used to start a game.
+
+## `/hg spectate`
+Used to teleport to players in hungergames after dying. Useful for watching the game after death.
+
+## `/hg teamchat`
+Used to toggle teamchat to switch chatting with teammates and chatting publicly. Useful for sharing sensitive information
  
 ## `/hg select`
-Used to get an arena selector, which is used in conjunction with the `/create` command to create the arena. 
+Used to get an arena selector, which is used in conjunction with the `/create` command to create the arena.
 
-## `/hg create`
-This command is used to create the arena for the game. The arena is the area of the map where the game is played.
+## `/hg end`
+Used to end a game before a player wins or the time runs out
+
+## `/hg map mapname`
+Used to switch maps for a game
+
+## `/hg map teamsize`
+Used to set the number of players per team for a game
 
 ## `/hg chestrefill`
 Refills all the chest in the arena. This command serves no function outside debugging.
@@ -18,20 +36,17 @@ Drops a supplydrop with loot in a random location in the arena. Serves no functi
 ## `/hg setspawn`
 Used get a spawnpoint selector, which is used to set spawnpoints for players to get teleported to before the game starts.
 
-## `/hg start`
-Used to start a game.
-
-## `/hg end`
-Used to end a game before a player wins or the time runs out
+## `/hg create`
+This command is used to create the arena for the game. The arena is the area of the map where the game is played.
 
 ## `/hg scanarea`
 Used to scan the arena for chests and saving locations. Needs to be run when the position or type of a chest is changed.
 
-## `/hg spectate`
-Used to teleport to players in hungergames after dying. Useful for watching the game after death.
+## `/hg border num_blocks center_x center_z`
+Used to set the size of the border in a game. num_blocks needs to be replaced with the width of the border from one end of the border to another, center_x and center_z to set the center of the world border.
 
 ## `/hg reloadconfig`
 Used to reload config and language files. This removes the need for restarting the server after changing any of the config or language files. 
 
-## `/hg border num_blocks center_x center_z`
-Used to set the size of the border in a game. num_blocks needs to be replaced with the width of the border from one end of the border to another, center_x and center_z to set the center of the world border.
+## `/hg saveworld`
+Used to save a copy of a world. Currently used for testing purposes only
