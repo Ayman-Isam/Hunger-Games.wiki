@@ -3,8 +3,8 @@ Here are all the commands for this plugin, note that all commands except for the
 ## `/hg join`
 Used to join the game, alternative for clicking the sign in the lobby.
 
-## `/hg leave`
-Used to leave the game
+## `/hg lobby`
+Used to return to the lobby
 
 ## `/hg start`
 Used to start a game.
@@ -21,10 +21,10 @@ Used to get an arena selector, which is used in conjunction with the `/create` c
 ## `/hg end`
 Used to end a game before a player wins or the time runs out
 
-## `/hg map mapname`
+## `/hg map <map_name>`
 Used to switch maps for a game
 
-## `/hg map teamsize`
+## `/hg map <team_size>`
 Used to set the number of players per team for a game
 
 ## `/hg chestrefill`
