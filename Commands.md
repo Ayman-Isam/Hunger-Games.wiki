@@ -11,9 +11,6 @@ Used to start a game.
 
 ## `/hg spectate`
 Used to teleport to players in hungergames after dying. Useful for watching the game after death.
-
-## `/hg teamchat`
-Used to toggle teamchat to switch chatting with teammates and chatting publicly. Useful for sharing sensitive information
  
 ## `/hg select`
 Used to get an arena selector, which is used in conjunction with the `/create` command to create the arena.
