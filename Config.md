@@ -15,10 +15,6 @@ num-supply-drops: 1
 # Minimum and Maximum stacks of different items for supply drops
 min-supply-drop-content: 2
 max-supply-drop-content: 6
-# Lobby world
-lobby-world: "world"
-# Reset world, this restores the world to a previous state
-reset-world: false
 # Players Per Team
 players-per-team: 1
 # Length of the game in seconds (default: 900)
@@ -36,19 +32,12 @@ auto-start:
   players: 8
 # Minimum number of players in a game, default is 2
 min-players: 2
-# Enable or disable players spectating on death, default is false, set to true to enable
-spectating: true
-# Enable auto-joining of games, default is false, set to true to enable
-auto-join: true
 # Enable voting for solo, duo, trio
 voting: false
-# Enable tips to let players get displayed tips periodically
-tips: true
-# Worlds that will be ignored by HungerGames
-ignored-worlds:
-  - "world_nether"
-  - "world_the_end"
-  # More worlds
+# Enables the use of an external library
+# Used to make players glow and change name colors
+# Disable if getting errors in plugin
+packetevents: false
 # Border settings
 border:
   # Border size in blocks, use size bigger than arena for no border, (default: 100)
@@ -81,5 +70,4 @@ killer-effects:
     duration: 300
     level: 0
 # For more information on changing potion effects, see https://github.com/cantankerous-ally/Hunger-Games/wiki/Cheat-Sheets/
-
 ```
